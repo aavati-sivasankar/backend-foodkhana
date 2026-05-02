@@ -7,6 +7,9 @@
     "start": "node app.js",
     "dev": "nodemon app.js"
   },
+  "engine":{
+    "node": "v22.20.0"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
